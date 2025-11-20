@@ -1,0 +1,18 @@
+{
+  "name": "node.js-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "announce.js",
+  "scripts": {
+    "start": "node announce.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.24.0",
+    "dotenv": "^17.2.3"
+  }
+}
